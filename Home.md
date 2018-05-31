@@ -63,5 +63,5 @@ Aqui está como ficou o nosso controle montado:
 ![ControleCapacitivoBrino.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ControleCapacitivoBrino.jpg)
 -ControleCapacitivoBrino.jpg
 
-![Funcionando2.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/Funcionando%20(2).jpg)
--Funcionando(2).jpg
+![Funcionando.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/Funcionando.jpg)
+-Funcionando.jpg
