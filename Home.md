@@ -37,3 +37,9 @@ Conecte sua placa Arduino ao computador e envie o código para ela. Você pode o
 
 ### 3. Teste do controle 
 Para verificar se o controle está tendo o comportamento esperado, abra o arquivo "UnoJoyProcessingVisualizer.exe" na pasta "TestarControle". Esse passo pode ser feito apenas em sistemas Windows.
+
+### 4. Troca do firmware da placa
+
+### 5. Conectar ao emulador
+
+### 6. Se divertir!
