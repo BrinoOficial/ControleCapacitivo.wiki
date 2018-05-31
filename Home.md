@@ -43,7 +43,9 @@ Para que o Arduino possa ser utilizado como Joystick é necessário alterar seu 
 - Atenção, esse tutorial serve apenas para o Windows!
 Para realizar a troca de firware pelo windows é necessário antes fazer download do programa FLIP desenvolvido pela ATMEL. O software pode ser baixado pelo link:
 [https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP](https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP)
-Após a instalação do programa execute o arquivo:
+Após a instalação do programa execute o arquivo "TransformarEmJoystick.bat" para converter o firmware pro do Joystick.
+
+Caso deseje desfazer a alterção execute o arquivo "TransformarEmArduino.bat" para converter o firware pro do Arduino.
 
 ### 5. Conectar ao emulador
 Usando o cabo USB, conecte o seu Arduino ao emulador. Ele deve ser reconhecido como um Joystick normal de computador. Vale a pena lembrar que diversos emuladores permitem o mapeamento das teclas do controle.
