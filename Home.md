@@ -15,6 +15,4 @@ O Projeto pode ser montado seguindo os seguintes passos:
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
 1. Monte o circuito (Também disponivel para o frtzing no arquivo ControleCapacitivo.fzz)
-
-
-Para começar conecte seu arduino no computador e faça upload do código 
+![ControleCapacitivo.png](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/ControleCapacitivo.png)
