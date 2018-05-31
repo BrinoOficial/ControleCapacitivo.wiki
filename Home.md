@@ -55,7 +55,8 @@ Após a instalação do programa execute o arquivo "TransformarEmJoystick.bat" p
 ![CMDFirmware.png](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CMDFirmware.png)
 -CMDFirmware.png
 
-- Caso apareça a seguinte mensagem de erro acesse a [página de correção de bugs](Inserir link)
+- Caso apareça a seguinte mensagem de erro acesse [correção de erros](https://github.com/BrinoOficial/ControleCapacitivo/wiki/Corre%C3%A7%C3%A3o-de-erros)
+![CorrecaoDeErro1](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CorrecaoDeErro/1.jpeg)
 
 - Caso deseje desfazer a alterção execute o arquivo "TransformarEmArduino.bat" para converter o firware pro do Arduino.
 
