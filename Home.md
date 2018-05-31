@@ -13,17 +13,17 @@ O Projeto pode ser montado seguindo os seguintes passos:
 6. Se divertir!
 
 ## Componentes:
-1 x Arduino Uno
-1 x Cabo USB para Arduino Uno
-6 x Resistor de 5MΩ
-6 x Capacitores de Cerâmica 101
-2 x Botões
-1 x Fios e protoboard
-6 x Batatas, legumes, metais (qualquer coisa para usar como sensor capacitivo)
+- 1 x Arduino Uno
+- 1 x Cabo USB para Arduino Uno
+- 6 x Resistor de 5MΩ
+- 6 x Capacitores de Cerâmica 101
+- 2 x Botões
+- 1 x Fios e protoboard
+- 6 x Batatas, legumes, metais (qualquer coisa para usar como sensor capacitivo)
 
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
-###1. Monte o circuito (Também disponivel para o frtzing no arquivo ControleCapacitivo.fzz)
+### 1. Monte o circuito (Também disponivel para o frtzing no arquivo ControleCapacitivo.fzz)
 
 ![ControleCapacitivo.png](https://github.com/BrinoOficial/ControleCapacitivo/blob/master/Imagens/ControleCapacitivo.png)
 -ControleCapacitivo.png
