@@ -50,7 +50,7 @@ Para que o Arduino possa ser utilizado como Joystick é necessário alterar seu 
 Para realizar a troca de firware pelo windows é necessário antes fazer download do programa FLIP desenvolvido pela ATMEL. O software pode ser baixado pelo link:
 [https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP](https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP)
 
-Antes de prosseguir é necessário colocar o Arduino em modo "DFU".
+- Antes de prosseguir é necessário colocar o Arduino em modo "DFU".
 Para fazer isso, basta fazer contato entre os dois pinos indicados na imagem com o Arduino conectado ao computador:
 ![ArduinoDFU.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ArduinoDFU.JPG)
 
