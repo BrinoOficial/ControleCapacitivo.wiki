@@ -39,6 +39,11 @@ Conecte sua placa Arduino ao computador e envie o código para ela. Você pode o
 Para verificar se o controle está tendo o comportamento esperado, abra o arquivo "UnoJoyProcessingVisualizer.exe" na pasta "TestarControle". Esse passo pode ser feito apenas em sistemas Windows.
 
 ### 4. Troca do firmware da placa
+Para que o Arduino possa ser utilizado como Joystick é necessário alterar seu firmware. Junto ao projeto estão os arquivos para a realizar a transferência de firmware do Arduino Uno para o do UnoJoy e vice versa
+- Linux
+
+- Windows
+Site para donwload do flip: https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP
 
 ### 5. Conectar ao emulador
 Usando o cabo USB, conecte o seu Arduino ao emulador. Ele deve ser reconhecido como um Joystick normal de computador. Vale a pena lembrar que diversos emuladores permitem o mapeamento das teclas do controle.
