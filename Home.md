@@ -16,3 +16,6 @@ O Projeto pode ser montado seguindo os seguintes passos:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
 1. Monte o circuito (Também disponivel para o frtzing no arquivo ControleCapacitivo.fzz)
 ![ControleCapacitivo.png](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/ControleCapacitivo.png)
+-ControleCapacitivo.png
+
+
