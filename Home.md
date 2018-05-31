@@ -37,7 +37,7 @@ Conecte sua placa Arduino ao computador e envie o código para ela. Você pode o
 
 ### 3. Teste do controle 
 Para verificar se o controle está tendo o comportamento esperado, abra o arquivo "UnoJoyProcessingVisualizer.exe" na pasta "TestarControle". Esse passo pode ser feito apenas em sistemas Windows.
-
+![TesteControlePrograma](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/testeControle.png)
 ### 4. Troca do firmware da placa
 Para que o Arduino possa ser utilizado como Joystick é necessário alterar seu firmware. Junto ao projeto estão os arquivos para a realizar a transferência de firmware do Arduino Uno para o do UnoJoy e vice versa
 - Atenção, esse tutorial serve apenas para o Windows!
