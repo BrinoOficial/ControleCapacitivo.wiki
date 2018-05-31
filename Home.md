@@ -12,12 +12,28 @@ O Projeto pode ser montado seguindo os seguintes passos:
 5. Conectar ao emulador
 6. Se divertir!
 
+## Componentes:
+1 x Arduino Uno
+1 x Cabo USB para Arduino Uno
+6 x Resistor de 5MΩ
+6 x Capacitores de Cerâmica 101
+2 x Botões
+1 x Fios e protoboard
+6 x Batatas, legumes, metais (qualquer coisa para usar como sensor capacitivo)
+
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
-1. Monte o circuito (Também disponivel para o frtzing no arquivo ControleCapacitivo.fzz)
+###1. Monte o circuito (Também disponivel para o frtzing no arquivo ControleCapacitivo.fzz)
+
 ![ControleCapacitivo.png](https://github.com/BrinoOficial/ControleCapacitivo/blob/master/Imagens/ControleCapacitivo.png)
 -ControleCapacitivo.png
 ![ControleCapacitivo_esquematico,png](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ControleCapacitivo_Esquem%C3%A1tico.png)
 -ControleCapacitivo_Esquemático.png
 
+Obs.: Para ajutar a distância de detecção e a sensibilidade do sensor podem ser usados outros valores de resistores e de capacitores, os adotados no exemplo funcioonaram como o esperado.
 
+###2. Upload do código "ControleCapacitivo.brpp" ou "ControleCapacitivo.ino" para a placa alvo
+Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (diponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para melhorar os resultados, os parametros "sensitivity" e "resolution" podem ser ajustados.
+
+###3. Teste do controle 
+Para verificar se o controle está tendo o comportamento esperado, abra o arquivo
