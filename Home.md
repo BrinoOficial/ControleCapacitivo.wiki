@@ -51,11 +51,13 @@ Para realizar a troca de firware pelo windows é necessário antes fazer downloa
 [https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP](https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP)
 Após a instalação do programa execute o arquivo "TransformarEmJoystick.bat" para converter o firmware pro do Joystick.
 
-Caso o processo ocorra de forma correta esta mensagem deve aparece pra você:
+- Caso o processo ocorra de forma correta esta mensagem deve aparece pra você:
 ![CMDFirmware.png](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CMDFirmware.png)
 -CMDFirmware.png
 
-Caso deseje desfazer a alterção execute o arquivo "TransformarEmArduino.bat" para converter o firware pro do Arduino.
+- Caso apareça a seguinte mensagem de erro acesse a [página de correção de bugs](Inserir link)
+
+- Caso deseje desfazer a alterção execute o arquivo "TransformarEmArduino.bat" para converter o firware pro do Arduino.
 
 ### 5. Conectar ao emulador
 Usando o cabo USB, conecte o seu Arduino ao emulador. Ele deve ser reconhecido como um Joystick normal de computador. Vale a pena lembrar que diversos emuladores permitem o mapeamento das teclas do controle.
