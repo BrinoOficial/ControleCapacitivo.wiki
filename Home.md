@@ -13,7 +13,7 @@ O Projeto pode ser montado seguindo os passos:
 6. Se divertir!
 
 ## Componentes:
-- 1 x Arduino Uno
+- 1 x Arduino Uno R3
 - 1 x Cabo USB para Arduino Uno
 - 6 x Resistor de 5MΩ
 - 6 x Capacitores de Cerâmica 101
@@ -49,6 +49,11 @@ Para que o Arduino possa ser utilizado como Joystick é necessário alterar seu 
 - Atenção, esse tutorial serve apenas para o Windows!
 Para realizar a troca de firware pelo windows é necessário antes fazer download do programa FLIP desenvolvido pela ATMEL. O software pode ser baixado pelo link:
 [https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP](https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP)
+
+Antes de prosseguir é necessário colocar o Arduino em modo "DFU".
+Para fazer isso, basta fazer contato entre os dois pinos indicados na imagem com o Arduino conectado ao computador:
+![ArduinoDFU.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ArduinoDFU.JPG)
+
 Após a instalação do programa execute o arquivo "TransformarEmJoystick.bat" para converter o firmware pro do Joystick.
 
 - Caso o processo ocorra de forma correta esta mensagem deve aparece pra você:
