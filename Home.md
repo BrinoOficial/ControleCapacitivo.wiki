@@ -41,5 +41,7 @@ Para verificar se o controle está tendo o comportamento esperado, abra o arquiv
 ### 4. Troca do firmware da placa
 
 ### 5. Conectar ao emulador
+Usando o cabo USB, conecte o seu Arduino ao emulador. Ele deve ser reconhecido como um Joystick normal de computador. Vale a pena lembrar que diversos emuladores permitem o mapeamento das teclas do controle.
 
 ### 6. Se divertir!
+Agora basta usar seu incrível controle para jogar o jogo de sua escolha.
