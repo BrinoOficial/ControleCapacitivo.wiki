@@ -32,6 +32,10 @@ O Projeto pode ser montado seguindo os seguintes passos:
 
 Obs.: Para ajutar a distância de detecção e a sensibilidade do sensor podem ser usados outros valores de resistores e de capacitores, os adotados no exemplo funcioonaram como o esperado.
 
+Aqui está o exemplo do circuito que montamos:
+![CircuitoBrino.JPG](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CircuitoBrino.JPG)
+-CircuitoBrino.JPG
+
 ### 2. Upload do código "ControleCapacitivo.brpp" ou "ControleCapacitivo.ino" para a placa alvo
 Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (diponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para melhorar os resultados, os parametros "sensitivity" e "resolution" podem ser ajustados.
 
@@ -54,3 +58,10 @@ Usando o cabo USB, conecte o seu Arduino ao emulador. Ele deve ser reconhecido c
 
 ### 6. Se divertir!
 Agora basta usar seu incrível controle para jogar o jogo de sua escolha.
+
+Aqui está como ficou o nosso controle montado:
+![ControleCapacitivoBrino.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ControleCapacitivoBrino.jpg)
+-ControleCapacitivoBrino.jpg
+
+![Funcionando2.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/Funcionando%20(2).jpg)
+-Funcionando(2).jpg
