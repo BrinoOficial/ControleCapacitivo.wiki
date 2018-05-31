@@ -32,8 +32,8 @@ O Projeto pode ser montado seguindo os seguintes passos:
 
 Obs.: Para ajutar a distância de detecção e a sensibilidade do sensor podem ser usados outros valores de resistores e de capacitores, os adotados no exemplo funcioonaram como o esperado.
 
-###2. Upload do código "ControleCapacitivo.brpp" ou "ControleCapacitivo.ino" para a placa alvo
+### 2. Upload do código "ControleCapacitivo.brpp" ou "ControleCapacitivo.ino" para a placa alvo
 Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (diponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para melhorar os resultados, os parametros "sensitivity" e "resolution" podem ser ajustados.
 
-###3. Teste do controle 
-Para verificar se o controle está tendo o comportamento esperado, abra o arquivo
+### 3. Teste do controle 
+Para verificar se o controle está tendo o comportamento esperado, abra o arquivo "UnoJoyProcessingVisualizer.exe" na pasta "TestarControle". Esse passo pode ser feito apenas em sistemas Windowns.
