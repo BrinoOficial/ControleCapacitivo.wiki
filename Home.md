@@ -40,12 +40,11 @@ Para verificar se o controle está tendo o comportamento esperado, abra o arquiv
 
 ### 4. Troca do firmware da placa
 Para que o Arduino possa ser utilizado como Joystick é necessário alterar seu firmware. Junto ao projeto estão os arquivos para a realizar a transferência de firmware do Arduino Uno para o do UnoJoy e vice versa
-- Linux
-
-- Windows
+- Atenção, esse tutorial serve apenas para o Windows!
 Para realizar a troca de firware pelo windows é necessário antes fazer download do programa FLIP desenvolvido pela ATMEL. O software pode ser baixado pelo link:
 [https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP](https://www.microchip.com/developmenttools/ProductDetails.aspx?PartNO=FLIP)
-Após a instalação do programa execute o arquivo: 
+Após a instalação do programa execute o arquivo:
+
 ### 5. Conectar ao emulador
 Usando o cabo USB, conecte o seu Arduino ao emulador. Ele deve ser reconhecido como um Joystick normal de computador. Vale a pena lembrar que diversos emuladores permitem o mapeamento das teclas do controle.
 
