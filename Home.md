@@ -37,6 +37,13 @@ Aqui está o exemplo do circuito que montamos:
 -CircuitoBrino.JPG
 
 ### 2. Upload do código "ControleCapacitivo.brpp" ou "ControleCapacitivo.ino" para a placa alvo
+Primeiramente, você deve adicionar a biblioteca "CapacitiveSensor", para isso siga os seguintes passos:
+- Arduino:
+Copie para a pasta "libraries" do Arduino, esta pasta fica por padrão do Windows localizada em: "C:\Program Files (x86)\Arduino\libraries" e no Linux em "Documentos/"
+
+- Brino:
+Copie o conteúdo da pasta bibliotecas para a pasta "Documentos/rascunhosBrino/bibliotecas". Caso ainda não possua uma pasta "bibliotecas" dentro de rascunhosBrino crie-a.
+
 Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (disponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para isso, garanta que você possui o programa necessário para tal, no caso ou o [Arduino](https://www.arduino.cc/en/Main/Software) ou o [Br.ino](http://brino.cc/download). Para melhorar os resultados, os parâmetros "sensitivity" e "resolution" podem ser ajustados.
 
 ### 3. Teste do controle 
