@@ -1,9 +1,10 @@
 ## Caso apareça o seguinte erro na parte de alteração de firmware do seu Arduino Uno:
 
+![Erro1](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CorrecaoDeErro/1.jpeg)
+
 - Verifique se ele está devidamente conectado ao computador e se o Arduino está no modo "DFU". 
 - Desconectar e reconectar a placa tende a ajudar também (vale a pena avisar que ao desconectar e reconectar a placa ela sai o estado "DFU").
 - Caso isso não resolva o problema, siga os seguintes passos:
-![Erro1](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CorrecaoDeErro/1.jpeg)
 
 ### 1.Abra o gerenciador de dispositivos:
 ![Erro2](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CorrecaoDeErro/2.jpeg)
