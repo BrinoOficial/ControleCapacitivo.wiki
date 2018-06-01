@@ -30,7 +30,7 @@
 
 # Caso os botões capacitivos estejam dando falsos positivos ou falsos negativos:
 
-Para melhorar os resultados, os parâmetros "sensitivity" e "resolution" podem ser ajustados. Adicionar "`USB.conectar(9600)`" na parte de " `Configuracao()` ", caso você esteja programando em Br.ino, ou " 'Serial.begin(9600)' " na parte de " 'setup()' ", caso esteja programando em Arduino, e alguns " 'USB.enviarln' " ou " 'Serial.println' " podem ajudar a ler os valores que estão sendo lidos. 
+Para melhorar os resultados, os parâmetros "sensitivity" e "resolution" podem ser ajustados. Adicionar "`USB.conectar(9600)`" na parte de "`Configuracao()`", caso você esteja programando em Br.ino, ou "`Serial.begin(9600)`" na parte de "`setup()`", caso esteja programando em Arduino, e alguns "`USB.enviarln`" ou "`Serial.println`" podem ajudar a ler os valores que estão sendo lidos. 
 Um exemplo de comando para fazer isso seria:
 - `USB.enviarln(cs[0].capacitiveSensor(resolution);` em Br.ino ou
 - `Serial.println(cs[0].capacitiveSensor(resolution);` em Arduino
