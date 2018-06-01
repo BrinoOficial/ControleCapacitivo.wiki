@@ -52,6 +52,7 @@ Para realizar a troca de firware pelo windows é necessário antes fazer downloa
 
 - Antes de prosseguir é necessário colocar o Arduino em modo "DFU".
 Para fazer isso, basta fazer contato entre os dois pinos indicados na imagem com o Arduino conectado ao computador:
+
 ![ArduinoDFU.jpg](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ArduinoDFU.JPG)
 
 Após a instalação do programa execute o arquivo "TransformarEmJoystick.bat" para converter o firmware pro do Joystick.
