@@ -1,7 +1,7 @@
 # Bem vindo a wiki do ControleCapacitivo.
 
 ## Sobre:
-Um controle capacitivo para o retropie utilizando o estilo do gameboy color. De modo geral, o Arduino é usado como um joystick que pode ser conectado ao computador por meio de sua porta USB. No caso, foi usado um emulador de GameBoy Color para jogar o título "Super Mario Bros". O mesmo projeto pode ser usado para outros jogos, tomando cuidado apenas para emular os controles corretos.
+Um controle capacitivo para o Retropie utilizando o estilo do Gameboy Color. De modo geral, o Arduino é usado como um joystick que pode ser conectado ao computador por meio de sua porta USB. No caso, foi usado um emulador de GameBoy Color para jogar o título "Super Mario Bros". O mesmo projeto pode ser usado para outros jogos, tomando cuidado apenas para emular os controles corretos.
 
 ## Passos:
 O Projeto pode ser montado seguindo os passos:
@@ -23,21 +23,21 @@ O Projeto pode ser montado seguindo os passos:
 
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
-### 1. Monte o circuito (Também disponivel para o fritzing no arquivo ControleCapacitivo.fzz)
+### 1. Monte o circuito (Também disponível para o fritzing no arquivo ControleCapacitivo.fzz)
 
 ![ControleCapacitivo.png](https://github.com/BrinoOficial/ControleCapacitivo/blob/master/Imagens/ControleCapacitivo.png)
 -ControleCapacitivo.png
 ![ControleCapacitivo_esquematico,png](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/ControleCapacitivo_Esquem%C3%A1tico.png)
 -ControleCapacitivo_Esquemático.png
 
-Obs.: Para ajutar a distância de detecção e a sensibilidade do sensor podem ser usados outros valores de resistores e de capacitores, os adotados no exemplo funcioonaram como o esperado.
+Obs.: Para ajustar a distância de detecção e a sensibilidade do sensor podem ser usados outros valores de resistores e de capacitores, os adotados no exemplo funcionaram como o esperado.
 
 Aqui está o exemplo do circuito que montamos:
 ![CircuitoBrino.JPG](https://raw.githubusercontent.com/BrinoOficial/ControleCapacitivo/master/Imagens/CircuitoBrino.JPG)
 -CircuitoBrino.JPG
 
 ### 2. Upload do código "ControleCapacitivo.brpp" ou "ControleCapacitivo.ino" para a placa alvo
-Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (diponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para melhorar os resultados, os parametros "sensitivity" e "resolution" podem ser ajustados.
+Conecte sua placa Arduino ao computador e envie o código para ela. Você pode optar pelo código em Arduino (disponível na pasta "Arduino") ou em Br.ino (disponível na pasta "Brino"), ambos possuem a mesma funcionalidade. Para melhorar os resultados, os parâmetros "sensitivity" e "resolution" podem ser ajustados.
 
 ### 3. Teste do controle 
 Para verificar se o controle está tendo o comportamento esperado, abra o arquivo "UnoJoyProcessingVisualizer.exe" na pasta "TestarControle". Esse teste pode ser efetuado apenas em sistemas Windows.
